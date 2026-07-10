@@ -24,8 +24,8 @@ description: How to use kingfisher (configure, ignore files, ignore errors, help
 
 - Version in MegaLinter: **1.105.0**
 - Visit [Official Web Site](https://github.com/mongodb/kingfisher#readme){target=_blank}
-- See [How to disable kingfisher rules in files](https://github.com/mongodb/kingfisher?tab=readme-ov-file#inline-ignore-directives){target=_blank}
-- See [Index of problems detected by kingfisher](https://github.com/mongodb/kingfisher/tree/main/data/rules){target=_blank}
+- See [How to disable kingfisher rules in files](https://github.com/mongodb/kingfisher#filtering-and-suppression){target=_blank}
+- See [Index of problems detected by kingfisher](https://mongodb.github.io/kingfisher/rules/builtin-rules){target=_blank}
 
 [![kingfisher - GitHub](https://gh-card.dev/repos/mongodb/kingfisher.svg?fullname=)](https://github.com/mongodb/kingfisher){target=_blank}
 
@@ -67,7 +67,7 @@ This linter is available in the following flavors
 
 kingfisher is called once on the whole project directory (`project` CLI lint mode)
 
-- filtering can not be done using MegaLinter configuration variables,it must be done using kingfisher configuration or ignore file (if existing)
+- filtering can not be done using MegaLinter configuration variables, it must be done using kingfisher configuration or ignore file (if existing)
 - `VALIDATE_ALL_CODEBASE: false` doesn't make kingfisher analyze only updated files
 
 ### Example calls
