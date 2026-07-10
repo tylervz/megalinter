@@ -24,6 +24,7 @@ description: How to use kingfisher (configure, ignore files, ignore errors, help
 
 - Version in MegaLinter: **1.105.0**
 - Visit [Official Web Site](https://github.com/mongodb/kingfisher#readme){target=_blank}
+- See [How to exclude files from being scanned by kingfisher](https://github.com/mongodb/kingfisher/blob/main/docs/USAGE.md#scan-while-ignoring-likely-test-files){target=_blank}
 - See [How to disable kingfisher rules in files](https://github.com/mongodb/kingfisher#filtering-and-suppression){target=_blank}
 - See [Index of problems detected by kingfisher](https://mongodb.github.io/kingfisher/rules/builtin-rules){target=_blank}
 
@@ -74,6 +75,13 @@ kingfisher is called once on the whole project directory (`project` CLI lint mod
 
 ```shell
 kingfisher scan .
+
+kingfisher scan . \
+  --ignore-comment "safe-secret" \
+  --exclude vendor/ \
+  --exclude '**/node_modules/**' \
+  --exclude-rule kingfisher.openai.1 \
+  --exclude-rule kingfisher.openai.2
 ```
 
 
